@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Inter:wght@300;400;600;700&family=Outfit:wght@300;400;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  /* theme variables moved into :root to avoid unknown at-rule @theme */
+  --color-fastbite-dark: #181512;
+  --color-fastbite-orange: #f97316;
+  --color-fastbite-light: #f7f2ec;
+  --font-sans: "Outfit", "Inter", system-ui, sans-serif;
+  --font-cursive: "Dancing Script", cursive;
+
+  font-family: 'Outfit', 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-cursive {
+  font-family: var(--font-cursive);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f7f2ec;
+  color: #1f1f1f;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+@keyframes slowTilt {
+  0%, 100% {
+    transform: rotate(30deg) translateY(0);
+  }
+  50% {
+    transform: rotate(30deg) translateY(-10px);
+  }
+}
+
+.slow-tilt {
+  transform-origin: center center;
+  animation: slowTilt 18s ease-in-out infinite;
+}

@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "composite": true,         /* Required for referenced projects */
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowSyntheticDefaultImports": true,
+    "strict": true
+    
+    /* REMOVE "noEmit": true if it is here */
+  },
+  "include": ["vite.config.ts"]
+}
